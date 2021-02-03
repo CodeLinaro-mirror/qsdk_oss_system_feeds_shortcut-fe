@@ -1,5 +1,5 @@
 #
-# Copyright (c) 2015, 2020 The Linux Foundation. All rights reserved.
+# Copyright (c) 2015, 2020-2021 The Linux Foundation. All rights reserved.
 # Permission to use, copy, modify, and/or distribute this software for
 # any purpose with or without fee is hereby granted, provided that the
 # above copyright notice and this permission notice appear in all copies.
@@ -45,6 +45,7 @@ Simulated sfe driver which act as an adapter to convert message between a connec
 endef
 
 EXTRA_CFLAGS+=-DSFE_SUPPORT_IPV6
+PKG_EXTMOD_SUBDIRS=simulated-driver
 
 define Build/Compile
 	$(MAKE) -C "$(LINUX_DIR)" \
