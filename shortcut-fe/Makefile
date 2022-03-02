@@ -25,7 +25,6 @@ ifeq ($(DUMP)$(PKG_VERSION),)
   PKG_VERSION:=g$(PKG_REV)
 endif
 
-
 include $(INCLUDE_DIR)/package.mk
 
 define KernelPackage/shortcut-fe
@@ -45,7 +44,6 @@ endef
 
 define KernelPackage/shortcut-fe/install
 	$(INSTALL_DIR) $(1)/etc/init.d
-	$(INSTALL_BIN) ./files/etc/init.d/shortcut-fe $(1)/etc/init.d
 	$(INSTALL_DIR) $(1)/usr/bin
 	$(INSTALL_BIN) ./files/usr/bin/sfe_dump $(1)/usr/bin
 endef
